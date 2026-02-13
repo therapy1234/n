@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.test{
+    background-color: red;
+    height: 200px;
+    width: 200px;
+    margin: 20px 4px 30px 10px;
+    
+}
+.tedst2{
+    background-color: aqua;
+}
